@@ -1,0 +1,50 @@
+[
+  {
+     "id": 1,
+    "nombre": "Classic Burger",
+    "categoria": "Clásicas",
+    "descripcion": "pan de hamburguesa con semillas de sésamo, carne vacuna, queso cheddar, lechuga, tomate, cebolla y salsa especial",
+    "precio": 8500,
+    "imagen": "./img/classic_burger.png"
+  },
+  {
+    "id": 2,
+    "nombre": "Bacon Burger",
+    "categoria": "Especiales",
+    "descripcion": "Carne vacuna a la parrilla con queso cheddar fundido, panceta crocante y salsa especial en pan con semillas.",
+    "precio": 10000,
+    "imagen": "./img/bacon_burger.png"
+  },
+  {
+    "id": 3,
+    "nombre": "Chicken Burger",
+    "categoria": "Clásicas",
+    "descripcion": "Pollo dorado y jugoso con lechuga fresca, tomate y aderezo suave, servido en pan de hamburguesa.",
+    "precio": 9000,
+    "imagen": "./img/chicken_burger.png"
+  },
+  {
+    "id": 4,
+    "nombre": "Veggie Burger",
+    "categoria": "Vegetarianas",
+    "descripcion": "Una opción sin carne, sabrosa y llena de vegetales, acompañada de lechuga, tomate y salsa especial.",
+    "precio": 8000,
+    "imagen": "./img/burger_veggie.png"
+  },
+  {
+    "id": 5,
+    "nombre": "Doble Cheese",
+    "categoria": "Especiales",
+    "descripcion": "Doble porción de carne vacuna con abundante queso cheddar fundido en pan suave con semillas.",
+    "precio": 11000,
+    "imagen": "./img/cheese_doble.png"
+  },
+  {
+    "id": 6,
+    "nombre": "House Burger",
+    "categoria": "Especiales",
+    "descripcion": "La especial de la casa: carne vacuna, queso cheddar, vegetales frescos y nuestra salsa especial.",
+    "precio": 12000,
+    "imagen": "./img/house_burger.png"
+  }
+]

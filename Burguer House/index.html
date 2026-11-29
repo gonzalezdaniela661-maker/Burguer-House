@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Burger House - hamburguesas artesanales y mucho sabor.">
+  <title>Burger House | Mucho sabor</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="shortcut icon" href="Img/Logo de hamburguesa Burguér House.png" type="image/x-icon">
+
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#inicio" aria-label="Burger House, inicio">
+      <span class="logo-icon">🍔</span>
+      <span>BURGER<br>HOUSE<span class="logo-dot">.</span></span>
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">☰</button>
+
+    <nav class="nav" id="nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#menu">Menú</a>
+      <a href="#combos">Combos</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <a class="cart-link" href="#carrito">🛒 Carrito <span id="cart-count">0</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <span class="eyebrow">SABOR QUE SE DISFRUTA</span>
+        <h1>LAS MEJORES<br><span>HAMBURGUESAS</span><br>ESTÁN ACÁ.</h1>
+        <p>Ingredientes frescos, sabor auténtico y mucho queso.</p>
+        <a class="button button-yellow" href="#menu">VER MENÚ <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="section-heading">
+        <span></span>
+        <div>
+          <h2>NUESTRO MENÚ</h2>
+          <p>Elegí tu favorita.</p>
+        </div>
+        <span></span>
+      </div>
+
+      <div class="filters">
+        <input type="search" id="search-input" placeholder="Buscar hamburguesa..." aria-label="Buscar producto">
+        <select id="category-filter" aria-label="Filtrar por categoría">
+          <option value="Todas">Todas las categorías</option>
+          <option value="Clásicas">Clásicas</option>
+          <option value="Especiales">Especiales</option>
+          <option value="Vegetarianas">Vegetarianas</option>
+        </select>
+      </div>
+
+      <div class="product-grid" id="product-list">
+        <!-- Los productos se cargan desde data/productos.json -->
+      </div>
+    </section>
+
+    <section class="combo-section" id="combos">
+      <div class="combo-image"></div>
+      <div class="combo-content">
+        <span class="eyebrow">PARA COMPARTIR</span>
+        <h2>UN COMBO.<br><span>MIL MOMENTOS.</span></h2>
+        <p>Tu hamburguesa favorita, papas crocantes y bebida bien fría.</p>
+        <a class="button button-yellow" href="#menu">ELEGÍ TU COMBO →</a>
+      </div>
+    </section>
+
+    <section class="about-section section" id="nosotros">
+      <span class="eyebrow">NUESTRA HISTORIA</span>
+      <h2>HECHAS CON PASIÓN,<br><span>SERVIDAS CON SABOR.</span></h2>
+      <p>En Burger House creemos que una buena hamburguesa empieza con ingredientes frescos, recetas simples y muchas ganas de compartir algo rico.</p>
+    </section>
+
+    <section class="cart-section section" id="carrito">
+      <div class="section-heading">
+        <span></span>
+        <div>
+          <h2>TU PEDIDO</h2>
+          <p>Revisá lo que elegiste.</p>
+        </div>
+        <span></span>
+      </div>
+      <div class="cart-box">
+        <div id="cart-items">
+          <p class="empty-cart">Todavía no agregaste productos.</p>
+        </div>
+        <div class="cart-total">
+          <strong>Total: <span id="cart-total">$0</span></strong>
+          <button class="button button-dark" id="checkout-button" type="button">CONFIRMAR PEDIDO</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contacto">
+      <div>
+        <span class="eyebrow">¿TENÉS UNA CONSULTA?</span>
+        <h2>HABLEMOS.</h2>
+        <p>Escribinos y te responderemos a la brevedad.</p>
+      </div>
+      <form id="contact-form" class="contact-form">
+        <label for="name">Nombre</label>
+        <input id="name" type="text" placeholder="Tu nombre" required>
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="tu@email.com" pattern="[^\s@]+@[^\s@]+\.com" title="Ingresá un correo con formato usuario@dominio.com." required>
+        <label for="message">Mensaje</label>
+        <textarea id="message" rows="4" placeholder="Escribí tu mensaje..." required></textarea>
+        <button class="button button-yellow" type="submit">ENVIAR MENSAJE</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <a class="logo footer-logo" href="#inicio">
+        <span class="logo-icon">🍔</span>
+        <span>BURGER<br>HOUSE<span class="logo-dot">.</span></span>
+      </a>
+      <p>Mucho sabor. Una sola pasión.</p>
+      <div class="footer-links">
+        <a href="#contacto">Contacto</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#menu">Menú</a>
+      </div>
+      <div class="social-links">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">◎</a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Burger House. Todos los derechos reservados.</div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
